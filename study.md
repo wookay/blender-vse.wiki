@@ -1,1 +1,2 @@
-- 자막 일괄 변경하는 법 (style)
+- 자막 일괄 변경하는 법 (styles)
+- Sketch 같이 이미지들 자동 배치  (layout, arrangements)
